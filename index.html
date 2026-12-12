@@ -27,19 +27,21 @@ a.alt{display:block;text-align:center;color:var(--p);text-decoration:none;font-w
 <div class="l">N</div>
 <h1>NetControl</h1>
 <p>إدارة راوترك من الموبايل: الشبكة والأجهزة والحجب.</p>
-<a class="big" id="dl" href="https://github.com/0gemy/netcontrol">تحميل التطبيق APK</a>
+<a class="big" id="dl" href="#">تحميل التطبيق APK</a>
 <a class="alt" href="https://github.com/0gemy/netcontrol">الكود على GitHub</a>
 </div>
 <div class="c">
-<div class="r"><span>الإصدار</span><span id="ver">1.6.0</span></div>
-<div class="r"><span>الحجم</span><span id="size">13.7 ميجا</span></div>
+<div class="r"><span>الإصدار</span><span id="ver">1.6.1</span></div>
+<div class="r"><span>الحجم</span><span id="size">13.8 MB</span></div>
 <div class="r"><span>التاريخ</span><span id="date">2026-12-12</span></div>
 </div>
-<div class="c"><p>نزّل الملف وافتحه، واسمح بالتثبيت لو الموبايل سأل. التطبيق بيشتغل وانت على شبكة الراوتر.</p></div>
+<div class="c"><p id="msg">نزّل الملف وافتحه، واسمح بالتثبيت لو الموبايل سأل. التطبيق بيشتغل وانت على شبكة الراوتر.</p></div>
 </div>
 <script>
+var dl=document.getElementById('dl'),msg=document.getElementById('msg'),apk='';
+dl.onclick=function(e){if(!apk){e.preventDefault();msg.textContent='مش قادر أجيب لينك التحميل دلوقتي. حدّث الصفحة وجرّب تاني.'}};
 fetch('versions.json').then(function(r){return r.json()}).then(function(v){
-if(v.apkUrl)document.getElementById('dl').href=v.apkUrl;
+if(v.apkUrl){apk=v.apkUrl;dl.href=v.apkUrl;}
 if(v.versionName)document.getElementById('ver').textContent=v.versionName;
 if(v.apkSizeLabel)document.getElementById('size').textContent=v.apkSizeLabel;
 if(v.date)document.getElementById('date').textContent=v.date;
