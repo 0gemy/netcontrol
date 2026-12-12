@@ -1,5 +1,5 @@
 {
-  "buildCommand": "mkdir -p public && cp index.html versions.json public/ && curl -sL -o public/netcontrol-1.6.1.apk \"https://drive.usercontent.google.com/download?id=1WmbwlLm717KqGEfKLXFLbSqqElptzPEI&export=download&confirm=t\"",
+  "buildCommand": "mkdir -p public && cp index.html versions.json public/ && curl -sL -o public/netcontrol-1.6.2.apk \"https://drive.usercontent.google.com/download?id=1qxokg03p32thZ2-cLtfFeA3-EqF5va3c&export=download&confirm=t\"",
   "outputDirectory": "public",
   "framework": null
 }
