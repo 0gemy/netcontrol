@@ -1,5 +1,5 @@
 {
-  "buildCommand": "mkdir -p public && cp index.html versions.json public/ && curl -sL -o public/netcontrol-1.6.2.apk \"https://drive.usercontent.google.com/download?id=1Nn4k2_5LMklf_qBdFonKAc2WbnRwNCfC&export=download&confirm=t\"",
+  "buildCommand": "mkdir -p public && cp index.html versions.json public/ && curl -fsSL 'https://drive.usercontent.google.com/download?id=1Nn4k2_5LMklf_qBdFonKAc2WbnRwNCfC&export=download&confirm=t' -o public/netcontrol-1.6.2.apk && echo \"17f584f30be0249c3cdef6e399c3c81b6633785d4f2f632e93f063defa6862fd  public/netcontrol-1.6.2.apk\" | sha256sum -c - && curl -fsSL 'https://drive.usercontent.google.com/download?id=1lonOS4aZ2SxULw9_SSnUW8wz_bG6zwqJ&export=download&confirm=t' -o public/netcontrol-1.7.0.apk && echo \"d77005c6196d1149db336598f6f43106c43ab34031b181d112fd70a27296be4f  public/netcontrol-1.7.0.apk\" | sha256sum -c -",
   "outputDirectory": "public",
   "framework": null
 }
