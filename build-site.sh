@@ -9,3 +9,4 @@ fetch_apk() {
 }
 fetch_apk 1.6.2 1Nn4k2_5LMklf_qBdFonKAc2WbnRwNCfC 17f584f30be0249c3cdef6e399c3c81b6633785d4f2f632e93f063defa6862fd
 fetch_apk 1.7.0 1lonOS4aZ2SxULw9_SSnUW8wz_bG6zwqJ d77005c6196d1149db336598f6f43106c43ab34031b181d112fd70a27296be4f
+fetch_apk 2.0.0 1Qw5sUpvBNscgo2lSq20ZRyyRC52t8gB- 7b003c2f129d7bdd23713c99a029bace1655ed7261b6b69c13348caccce38dbd
