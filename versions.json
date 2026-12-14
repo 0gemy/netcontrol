@@ -1,10 +1,10 @@
 {
-  "versionCode": 41,
-  "versionName": "2.0.11",
-  "apkUrl": "https://netcontrol-app.vercel.app/netcontrol-2.0.11.apk",
+  "versionCode": 42,
+  "versionName": "2.0.12",
+  "apkUrl": "https://netcontrol-app.vercel.app/netcontrol-2.0.12.apk",
   "pageUrl": "https://netcontrol-app.vercel.app/",
   "repoUrl": "https://github.com/0gemy/netcontrol",
   "date": "2026-12-14",
-  "apkSizeLabel": "702 KB",
-  "sha256": "c5d3ea403576ecf23fcecb7362d0bbbce5eabedab5bf69b9ffb2346fe6ca04db"
+  "apkSizeLabel": "706 KB",
+  "sha256": "4dd8f53e347a57d81693469d82ca2f08552e0f6a45d947b78b71f565211f1b8a"
 }
